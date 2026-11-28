@@ -10,8 +10,8 @@ export const SUPPORTED_AI_PROVIDERS: AiProviderInfo[] = [
       return t(`Connect an Ace Data Cloud API key to use its available chat models.
 
 1. Register or sign in at [Applications](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=acedatacloud_activepieces_provider_api_key).
-2. If needed, choose **Initialize General Application**, then copy its API key or open **Manage Keys → Create** for a dedicated Activepieces key.
-3. Check model access, balance and [current prices](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=acedatacloud_activepieces_provider_pricing). If you restrict Allowed APIs, include /v1/models and /v1/chat/completions.
+2. On the **General Application** card, click the copy button beside **API KEY**, or open **Manage Keys → Create** for a dedicated Activepieces key.
+3. Check model access and [current prices](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=acedatacloud_activepieces_provider_pricing). If the application balance is low, click **Top Up** on its card. If you restrict Allowed APIs, include /v1/models and /v1/chat/completions.
 4. Paste only the key below, without Bearer. A platform management token is not an API key. Models are read from your account; media generation uses separate service Pieces.`);
     },
   },
