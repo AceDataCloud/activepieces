@@ -8,14 +8,14 @@ description: "原生 Provider 候选的授权与首用说明"
 ## 获取 API Key
 
 1. 在 [Ace Applications](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=acedatacloud_activepieces_provider_api_key) 注册或登录。
-2. 若没有通用应用，点击 **Initialize General Application**。打开通用应用或有聊天模型权限的应用；通用 Key 可访问账号有权使用的服务，专用 Key 仅限该服务。
-3. 复制应用 Key，或进入 **Manage Keys → Create**，创建名为 Activepieces 的独立 Key，按需设置有效期和用量限制。若限制 Allowed APIs，应包括 `/v1/models` 与 `/v1/chat/completions`。
+2. 页面会自动准备好**通用应用**卡片。可使用通用应用或有聊天模型权限的应用。通用 Key 可访问账号有权使用的服务，专用 Key 仅限该服务。
+3. 点击应用卡片上 **API KEY** 旁的复制按钮，或进入 **Manage Keys → Create**，创建名为 Activepieces 的独立 Key，按需设置有效期和用量限制。若限制 Allowed APIs，应包括 `/v1/models` 与 `/v1/chat/completions`。
 
 ![复制 Key 或进入 Manage Keys：真实已脱敏控制台参考](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/get-api-key-en.png)
 
 ![创建独立 Key：真实已脱敏控制台参考](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png)
 
-图片为固定源码的真实脱敏参考，2026-10-18 复用；没有可用凭据，也不证明新的模型请求。查看[当前价格与余额](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=acedatacloud_activepieces_provider_pricing)，不承诺固定免费额度。
+图片为固定源码的真实脱敏参考，2026-10-18 复用；没有可用凭据，也不证明新的模型请求。查看[当前价格](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=acedatacloud_activepieces_provider_pricing)，不承诺固定免费额度。应用余额不足时，点击该应用卡片上的**充值**。
 
 ## 在含本实现的 Activepieces 版本里配置
 
